@@ -98,7 +98,7 @@ Pentesting básico  →  Automatización  →  Desarrollo  →  Documentación
 ---
 
 <p align="center">
-  <a href="https://t4ifi.github.io">🌐 Visitá mi portfolio</a>
+  <a href="https://www.linkedin.com/in/andr%C3%A9snu%C3%B1ez/">🌐 Visitá mi linkedin</a>
   ·
   <a href="https://github.com/t4ifi?tab=repositories">📂 Explorá mis repositorios</a>
 </p>
